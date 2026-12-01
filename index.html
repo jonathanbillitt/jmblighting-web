@@ -417,6 +417,7 @@
 const SHARED = {
   ch: "Up to five per output: RGB, RGBW, RGBWA or tuneable white",
   power: "Built-in 24&nbsp;V supply · 100–240&nbsp;V mains in on powerCON TRUE1",
+  powerRack: "Built-in 24&nbsp;V supply · 230&nbsp;V mains in on powerCON TRUE1",   // 230 V only (Hardware 2026-12-01)
   in: "DMX512 in and thru (5-pin XLR) · CRMX wireless (LumenRadio), external aerial · full RDM",
   app: "Bluetooth LE, run from your phone: no account, no cloud",
   dim: "~16-bit, temporally dithered · PWM Camera 19.2&nbsp;kHz (default), 8, 15.6 or 20&nbsp;kHz, Scrambled, or custom 2–20&nbsp;kHz, per output",
@@ -432,13 +433,13 @@ const UNITS = {
     ["Cooling", "Fanless"], ["Enclosure", "Compact aluminium case"], ["Firmware updates", SHARED.upd], ["Made in", "United Kingdom"]] },
   four: { name: "4our", hash: "4our", sub: "Four independent outputs: the everyday rig controller for a set, a stage or a studio floor.", rows: [
     ["Outputs", "4 × 6-pin XLR (Neutrik)"], ["Channels", SHARED.ch], ["Current", "6.75&nbsp;A per output · 27&nbsp;A total"],
-    ["Power", SHARED.power], ["Control in", SHARED.in], ["App", SHARED.app],
+    ["Power", SHARED.powerRack], ["Control in", SHARED.in], ["App", SHARED.app],
     ["Front panel", "2.42″ OLED and rotary encoder · a 1.3″ screen for every output · status lights for power, DMX, RDM, CRMX and link"],
     ["Dimming", SHARED.dim], ["Effects", SHARED.fx], ["Protection", SHARED.prot],
     ["Cooling", "80&nbsp;mm fan, rear exhaust"], ["Enclosure", "2U 19-inch rack, black glass front"], ["Firmware updates", SHARED.upd], ["Made in", "United Kingdom"]] },
   eight: { name: "8ight", hash: "8ight", sub: "Eight outputs from one box: for larger builds, standing sets and touring racks.", rows: [
     ["Outputs", "8 × 6-pin XLR (Neutrik)"], ["Channels", SHARED.ch], ["Current", "6.75&nbsp;A per output · 54&nbsp;A total"],
-    ["Power", SHARED.power], ["Control in", SHARED.in], ["App", SHARED.app],
+    ["Power", SHARED.powerRack], ["Control in", SHARED.in], ["App", SHARED.app],
     ["Front panel", "2.42″ OLED and rotary encoder · a 1.3″ screen for every output · status lights for power, DMX, RDM, CRMX and link"],
     ["Dimming", SHARED.dim], ["Effects", SHARED.fx], ["Protection", SHARED.prot],
     ["Cooling", "Fan, rear exhaust"], ["Enclosure", "2U 19-inch rack, black glass front"], ["Firmware updates", SHARED.upd], ["Made in", "United Kingdom"]] } };
