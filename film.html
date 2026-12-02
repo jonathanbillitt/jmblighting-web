@@ -562,7 +562,7 @@ async function show(k) {
   $("vBar").parentNode.style.display = "";
   if (cur === k && model) { $("vLoad").style.display = "none"; three.dirty = true; if (!raf) { raf = true; loop(); } return; }
   if (model) { three.scene.remove(model); model.traverse(o => { if (o.geometry) o.geometry.dispose(); }); model = null; cur = null; }
-  three.loader.load(`models/${k}.glb?v=18`, g => {
+  three.loader.load(`models/${k}.glb?v=19`, g => {
     if (openKey !== k) return;      // closed or switched while it loaded
     model = g.scene; cur = k;
     // The 4our/8ight glass overlay (the only clearcoat print with a big map) sits over the metal plate's own print; both
