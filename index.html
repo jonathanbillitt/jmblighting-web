@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en"><head>
+<html lang="en" class="appstore-off"><head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
@@ -86,6 +86,18 @@
   .appband .row{ display:flex; gap:44px; align-items:center; flex-wrap:wrap; }
   .appband .txt{ flex:1; min-width:280px; }
   .appband .badges{ display:flex; gap:12px; flex-wrap:wrap; margin-top:22px; }
+  /* Store badges (Jonathan 2026-12-17): the official artwork, untouched. The same visible height, 48 px (Apple:
+     40 px at least; Google: the same size as the other badge or larger), Apple's first, a quarter of the height
+     clear round each. Google's file carries 41 of its 250 px as clear space all round, so its image is drawn
+     taller and pulled in by that margin. The App Store badge waits for Apple's release: html.appstore-off hides
+     it and its credit line; take that class off the day the app is on the App Store. */
+  .stores{ display:flex; gap:14px; align-items:center; flex-wrap:wrap; margin-top:26px; }
+  .stores a{ display:block; line-height:0; }
+  .stores .as img{ height:48px; width:auto; }
+  .stores .gp img{ height:72px; width:auto; margin:-11.8px; }   /* 168 of 250 px visible: 48.4 */
+  .appstore-off .as{ display:none; }
+  .webapp{ margin:14px 0 0; font-size:14px; color:var(--dim); }
+  .webapp a{ color:var(--text); text-decoration:underline; text-underline-offset:3px; }
   .pill{ font-size:13px; color:var(--dim); border:1px solid var(--line);
     padding:6px 12px; border-radius:999px; background:rgba(255,255,255,.02); }
   /* docs */
@@ -283,9 +295,11 @@
       <span class="pill">Camera-safe dimming</span>
       <span class="pill">Wireless firmware updates</span>
     </div>
-    <div class="cta" style="margin-top:26px">
-      <a class="btn" href="https://app.jmblighting.co.uk/" target="_blank" rel="noopener">Open the app</a>
+    <div class="stores">
+      <a class="as" href="https://apps.apple.com/app/id6848825583" target="_blank" rel="noopener"><img src="badges/app-store.svg" alt="Download on the App Store"></a>
+      <a class="gp" href="https://play.google.com/store/apps/details?id=uk.co.jmblighting.app" target="_blank" rel="noopener"><img src="badges/google-play.png" alt="Get it on Google Play"></a>
     </div>
+    <p class="webapp">On a computer, <a href="https://app.jmblighting.co.uk/" target="_blank" rel="noopener">open the app</a> in Chrome or Edge.</p>
   </div>
 </div><div class="shots"><img loading="lazy" src="app-control.png?v5" alt="Per-port control"><img loading="lazy" src="app-colour.png?v5" alt="Console-style colour picker"><img loading="lazy" src="app-ports.png?v5" alt="Live telemetry"><img loading="lazy" src="app-diag.png?v5" alt="DMX universe analyser"></div></div></section>
 
@@ -397,7 +411,8 @@
   <div style="flex-basis:100%; margin-top:8px; font-size:12px; line-height:1.5; color:#6b6b8a">
     This site sets no cookies and collects nothing. CRMX™ is a trademark of LumenRadio
     AB. The Bluetooth® word mark and logos are registered trademarks owned by Bluetooth
-    SIG, Inc. All other trademarks are the property of their respective owners.</div>
+    SIG, Inc. Google Play and the Google Play logo are trademarks of Google LLC.<span class="as"> Apple, the Apple
+    logo and App Store are trademarks of Apple Inc.</span> All other trademarks are the property of their respective owners.</div>
 </div></footer>
 
 <!-- 3D viewer: opened from the product cards (and by #zone, #four, #eight; the old #4our / #8ight links still work). -->
